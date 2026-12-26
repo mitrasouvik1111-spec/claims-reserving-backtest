@@ -1,0 +1,5 @@
+method,median_error_%,median_abs_error_%,within_10%_share,under_reserved_share,best_method_share
+Chain ladder (paid),14.9264,19.8263,0.2683,0.2439,0.2561
+Chain ladder (incurred),-0.9848,15.0086,0.3415,0.5122,0.4634
+Bornhuetter-Ferguson,23.4151,25.4952,0.2073,0.1829,0.1098
+Cape Cod,21.063,22.7266,0.2805,0.2195,0.1707
